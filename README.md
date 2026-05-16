@@ -25,7 +25,7 @@ Skillathon 제출물을 만들면서 실제 발표자료 제작 흐름도 재사
 - 사용자가 제공한 참고 자료, URL, 이미지·영상 후보.
 - 포함하거나 제외해야 할 내용.
 
-예시 주제는 `비개발자를 위한 Codex 튜토리얼-10분 마스터`다.
+예시 주제는 `Codex 초보자를 위한 소개자료` 10분 발표다.
 
 ## 출력
 
@@ -92,7 +92,15 @@ Skillathon 제출물을 만들면서 실제 발표자료 제작 흐름도 재사
 - `rg -n "(sk-[A-Za-z0-9]{10,}|Bearer [A-Za-z0-9._-]+|ghp_[A-Za-z0-9_]+|xox[baprs]-|AIza[0-9A-Za-z_-]+)" README.md SKILL.md checklist.md context-notes.md references`로 대표적인 비밀값 패턴을 확인했고, 실제 값은 발견되지 않았다.
 - `git diff --check`로 Markdown 공백 오류를 확인했고 통과했다.
 
-예시 주제 `비개발자를 위한 Codex 튜토리얼-10분 마스터`의 실제 산출물 생성은 다음 단계에서 수행한다.
+예시 주제 `Codex 초보자를 위한 소개자료`의 실제 산출물을 생성했다.
+
+- `presentation_outline.md`.
+- `research_sources.md`.
+- `presentation.pptx`.
+- `speaker_script.md`.
+- `review_notes.md`.
+
+추가 검증 결과는 `review_notes.md`에 정리했다.
 
 ## 한계와 다음 확장 아이디어
 

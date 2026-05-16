@@ -29,7 +29,7 @@
 ## 예시 입력
 
 ```yaml
-topic: "비개발자를 위한 Codex 튜토리얼-10분 마스터"
+topic: "Codex 초보자를 위한 소개자료"
 purpose: "비개발자가 Codex로 문서 정리와 반복 업무 자동화를 시작할 수 있게 돕는다."
 audience: "Codex를 처음 접하는 비개발자"
 audience_level: "입문"

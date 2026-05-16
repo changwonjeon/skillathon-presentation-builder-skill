@@ -27,7 +27,7 @@ description: Use this skill when a user wants to create a Korean presentation wo
 - 참고 자료, 문헌, URL, 이미지·영상 후보.
 - 포함해야 할 내용과 제외해야 할 내용.
 
-입력 스키마와 예시는 `references/schema.md`를 따른다. 제출 예시 주제는 `비개발자를 위한 Codex 튜토리얼-10분 마스터`다.
+입력 스키마와 예시는 `references/schema.md`를 따른다. 제출 예시 주제는 `Codex 초보자를 위한 소개자료`다.
 
 ## 출력
 

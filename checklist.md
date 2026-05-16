@@ -39,3 +39,13 @@
 - [x] 비밀값, 개인정보, 내부 데이터 노출 가능성을 점검한다.
 - [x] README에 검증 결과와 한계를 적는다.
 - [x] GitHub 제출 링크에 포함할 핵심 경로를 정리한다.
+
+## 6. 예시 발표자료 생성
+
+- [x] `Codex 초보자를 위한 소개자료` 10분 발표 브리프를 확정한다.
+- [x] 공식 자료 중심으로 `research_sources.md`를 작성한다.
+- [x] 10분 분량의 `presentation_outline.md`를 작성한다.
+- [x] `Noto Sans KR` 기준으로 `presentation.pptx`를 생성한다.
+- [x] 슬라이드별 `speaker_script.md`를 작성한다.
+- [x] `review_notes.md`에 시간, 청중, 핵심 메시지 검증 결과를 정리한다.
+- [x] PPTX 렌더와 패키지 검증을 수행한다.
