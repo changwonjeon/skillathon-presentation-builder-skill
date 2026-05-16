@@ -103,7 +103,7 @@ Skillathon 제출물을 만들면서 실제 발표자료 제작 흐름도 재사
 
 ## 제출 링크에 포함할 정보
 
-- GitHub 저장소 URL: 제출 전 사용자가 확정.
+- GitHub 저장소 URL: `https://github.com/changwonjeon/skillathon-presentation-builder-skill`
 - README 경로: `README.md`
 - SKILL 경로: `SKILL.md`
 - 검증 체크리스트 경로: `references/evaluation-checklist.md`

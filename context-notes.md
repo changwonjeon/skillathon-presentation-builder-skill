@@ -18,3 +18,4 @@
 - 자료 정리는 최소한 자료 설명, 출처 URL, 저작권 또는 라이선스 확인 결과를 묶어 관리한다.
 - AI 생성 이미지나 저작권 위험 자료는 `주의 필요`로 분리한다.
 - PPTX 평가는 시간 대비 분량, 청중에 맞는 용어, 핵심 메시지와 발표 목적의 부합을 필수 기준으로 둔다.
+- GitHub 원격 저장소 후보는 `https://github.com/changwonjeon/skillathon-presentation-builder-skill`로 정했고, 로컬 `origin`은 해당 URL에 연결했다.
