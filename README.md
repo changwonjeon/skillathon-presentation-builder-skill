@@ -24,8 +24,6 @@ TODO: 결과물 형식과 저장 위치를 적습니다.
 ├── SKILL.md
 ├── checklist.md
 ├── context-notes.md
-├── mock-data/
-│   └── README.md
 └── references/
     ├── evaluation-checklist.md
     ├── execution-prompt.md
@@ -50,4 +48,3 @@ TODO: 현재 Skill이 다루지 않는 범위와 다음 개선 아이디어를 �
 - README 경로: `README.md`
 - SKILL 경로: `SKILL.md`
 - references 경로: `references/`
-- mock data 경로: `mock-data/`
